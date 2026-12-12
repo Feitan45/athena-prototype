@@ -94,6 +94,6 @@
 - [ ] Drawing mode
 - [ ] End-of-session summary
 - [x] GitHub repo created
-- [ ] Code pushed to the repo
+- [x] Code pushed to the repo
 - [ ] GitHub Pages turned on (repo Settings → Pages → Source: GitHub Actions)
 - [ ] Live link works and is added to my Framer portfolio
