@@ -1,0 +1,265 @@
+{
+  "decks": [
+    {
+      "id": "anatomy-1",
+      "title": "Anatomy 1",
+      "cards": [
+        {
+          "id": "foramen-magnum",
+          "type": "cloze",
+          "image": "images/foramen-magnum.png",
+          "imageAlt": "Base of a human skull seen from above, with an arrow pointing to the large opening",
+          "segments": [
+            {
+              "text": "The "
+            },
+            {
+              "bold": "foramen magnum"
+            },
+            {
+              "text": " is a large opening at the "
+            },
+            {
+              "blank": "base of the skull"
+            },
+            {
+              "text": " through which the "
+            },
+            {
+              "blank": "spinal cord"
+            },
+            {
+              "text": " passes to connect with the brainstem."
+            }
+          ]
+        },
+        {
+          "id": "clavicle",
+          "type": "cloze",
+          "image": "images/clavicle.png",
+          "imageAlt": "Illustration of the upper rib cage with the collarbones highlighted in red",
+          "segments": [
+            {
+              "text": "The "
+            },
+            {
+              "blank": "clavicle"
+            },
+            {
+              "text": ", or collarbone, connects the "
+            },
+            {
+              "blank": "sternum"
+            },
+            {
+              "text": " to the shoulder blade and supports wide arm movements."
+            }
+          ]
+        },
+        {
+          "id": "sodium-potassium-pump",
+          "type": "cloze",
+          "image": "images/sodiumPotassiumPump.png",
+          "imageAlt": "Diagram of a cell membrane pump with sodium ions inside, potassium ions outside, and ATP",
+          "segments": [
+            {
+              "text": "The "
+            },
+            {
+              "bold": "sodium-potassium pump"
+            },
+            {
+              "text": " moves "
+            },
+            {
+              "blank": "3 sodium"
+            },
+            {
+              "text": " ions out of the cell and "
+            },
+            {
+              "blank": "2 potassium"
+            },
+            {
+              "text": " ions in, powered by "
+            },
+            {
+              "blank": "ATP"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "id": "skin",
+          "type": "cloze",
+          "image": "images/anatomy.png",
+          "imageAlt": "3D model of a human head and neck, half showing skin and half showing muscles",
+          "segments": [
+            {
+              "text": "The "
+            },
+            {
+              "bold": "skin"
+            },
+            {
+              "text": " is the "
+            },
+            {
+              "blank": "largest organ"
+            },
+            {
+              "text": " in the human body and acts as a protective "
+            },
+            {
+              "blank": "barrier"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "id": "femur",
+          "type": "cloze",
+          "segments": [
+            {
+              "text": "The "
+            },
+            {
+              "bold": "femur"
+            },
+            {
+              "text": " is the "
+            },
+            {
+              "blank": "longest bone"
+            },
+            {
+              "text": " in the body, running from the hip to the "
+            },
+            {
+              "blank": "knee"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "id": "heart-chambers",
+          "type": "cloze",
+          "segments": [
+            {
+              "text": "The "
+            },
+            {
+              "bold": "heart"
+            },
+            {
+              "text": " has "
+            },
+            {
+              "blank": "four chambers"
+            },
+            {
+              "text": ": two atria on top and two "
+            },
+            {
+              "blank": "ventricles"
+            },
+            {
+              "text": " below."
+            }
+          ]
+        },
+        {
+          "id": "red-blood-cells",
+          "type": "cloze",
+          "segments": [
+            {
+              "bold": "Red blood cells"
+            },
+            {
+              "text": " carry "
+            },
+            {
+              "blank": "oxygen"
+            },
+            {
+              "text": " around the body using an iron-rich protein called "
+            },
+            {
+              "blank": "hemoglobin"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "id": "diaphragm",
+          "type": "cloze",
+          "segments": [
+            {
+              "text": "The "
+            },
+            {
+              "bold": "diaphragm"
+            },
+            {
+              "text": " is a dome-shaped "
+            },
+            {
+              "blank": "muscle"
+            },
+            {
+              "text": " below the lungs that contracts to help you "
+            },
+            {
+              "blank": "breathe in"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "id": "mcq-largest-organ",
+          "type": "mcq",
+          "question": "What is the largest organ in the human body?",
+          "image": "images/anatomy.png",
+          "imageAlt": "3D model of a human head and neck, half showing skin and half showing muscles",
+          "options": [
+            "Heart",
+            "Liver",
+            "Skin",
+            "Lungs"
+          ],
+          "answer": "Skin",
+          "explanation": "The skin covers your entire body and acts as a protective barrier.",
+          "wrongExplanation": "The skin is the largest organ in your body, covering the whole body.",
+          "imageFocus": "top"
+        },
+        {
+          "id": "mcq-collarbone",
+          "type": "mcq",
+          "question": "Which bone is known as the collarbone?",
+          "image": "images/clavicle.png",
+          "imageAlt": "Illustration of the upper rib cage with the collarbones highlighted in red",
+          "options": [
+            "Scapula",
+            "Clavicle",
+            "Femur",
+            "Tibia"
+          ],
+          "answer": "Clavicle",
+          "explanation": "The collarbone, also called the clavicle, supports your shoulder, allowing wide arm movements.",
+          "wrongExplanation": "The clavicle is the collarbone. It supports your shoulder, allowing wide arm movements.",
+          "imageFocus": "center"
+        }
+      ]
+    }
+  ]
+}

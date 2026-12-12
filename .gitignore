@@ -1,0 +1,7 @@
+node_modules
+dist
+.DS_Store
+
+# Design source files stay local (app images live in public/images)
+designs/
+img/

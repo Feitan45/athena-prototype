@@ -1,0 +1,134 @@
+/*
+  Athena design tokens.
+  Source of truth: CLAUDE.md tables + Figma file "athena1 (Copy)" (Reveal frames).
+  Tailwind v4 turns every variable in @theme into utility classes, e.g.
+  --color-primary  ->  bg-primary / text-primary / border-primary
+  Components must use these classes or var(--…) — never raw hex values or px font sizes.
+*/
+
+@theme {
+  /* ---------- Colors (CLAUDE.md) ---------- */
+  --color-primary: #014733;          /* dark green: main buttons, icons, key UI, correct-answer text */
+  --color-bg-faded: #d9efe9;         /* faded green: active/selected backgrounds, correct-answer fill */
+  --color-bg: #ffffff;               /* page background */
+  --color-text-on-primary: #ffffff;  /* text on dark green buttons */
+  --color-error: #85362b;            /* wrong answers, error states */
+  --color-text: #0d0d0d;             /* main text */
+  --color-text-muted: #555555;       /* hints, secondary info */
+
+  /* Derived from the tokens above (no new hex values) */
+  --color-border: color-mix(in srgb, var(--color-text-muted) 15%, var(--color-bg));   /* card outline */
+  --color-primary-pressed: color-mix(in srgb, var(--color-primary) 80%, var(--color-text)); /* pressed dark buttons */
+  --color-blank-stripe: color-mix(in srgb, var(--color-primary) 25%, var(--color-bg-faded)); /* striped blanks */
+  --color-error-faded: color-mix(in srgb, var(--color-error) 20%, var(--color-bg));        /* "Incorrect" banner + wrong option */
+  --color-option: color-mix(in srgb, var(--color-text-muted) 6%, var(--color-bg));         /* MCQ answer button */
+  --color-option-disabled: color-mix(in srgb, var(--color-text-muted) 15%, var(--color-bg)); /* MCQ options after a wrong answer */
+  --color-option-border: color-mix(in srgb, var(--color-text-muted) 60%, var(--color-bg)); /* their outline + gray banner */
+  --color-track: color-mix(in srgb, var(--color-text-muted) 20%, var(--color-bg));         /* progress bar track */
+  --color-progress-start: color-mix(in srgb, var(--color-primary) 35%, var(--color-bg));   /* progress fill gradient start */
+  /* Confetti — green family only */
+  --color-confetti-1: var(--color-primary);
+  --color-confetti-2: color-mix(in srgb, var(--color-primary) 60%, var(--color-bg));
+  --color-confetti-3: color-mix(in srgb, var(--color-primary) 30%, var(--color-bg));
+  --color-confetti-4: var(--color-bg-faded);
+
+  /* ---------- Fonts ---------- */
+  --font-header: "Nunito", ui-rounded, system-ui, sans-serif;
+  --font-body: "Inter", system-ui, sans-serif;
+
+  /* ---------- Type sizes (CLAUDE.md + Figma) ---------- */
+  --text-header: 20px;        /* Nunito 700 */
+  --text-question: 20px;      /* Inter 500 */
+  --text-reveal: 20px;        /* Nunito 400, line-height 1.9 — Figma Reveal card text */
+  --text-explanation: 16px;   /* Inter 600 */
+  --text-button: 20px;        /* Inter 400 */
+  --text-pill: 16px;          /* Inter 500 — Figma mode pills */
+  --text-confirm: 24px;       /* Inter 600 */
+  --text-meta: 14px;          /* Inter 400 — Figma "Card 5 of 27" */
+  --text-caption: 12px;       /* Inter 500 italic, line-height 1.7 */
+
+  /* ---------- Corner radius (Figma) ---------- */
+  --radius-card: 20px;
+  --radius-button: 10px;
+  --radius-pill: 30px;
+  --radius-blank: 20px;
+  --radius-image: 8px;
+
+  /* ---------- Motion ---------- */
+  --duration-base: 200ms;
+  --ease-out-soft: cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+/* Spacing uses Tailwind's built-in 4px scale (p-2 = 8px, p-4 = 16px, p-6 = 24px),
+   which matches the Figma layout (24px page padding, 24px section gaps, 16px card gaps). */
+
+/* ---------- Composite type styles ---------- */
+@utility type-header {
+  font-family: var(--font-header);
+  font-weight: 700;
+  font-size: var(--text-header);
+  line-height: 1.2;
+}
+@utility type-question {
+  font-family: var(--font-body);
+  font-weight: 500;
+  font-size: var(--text-question);
+  line-height: 1.3;
+}
+@utility type-reveal {
+  font-family: var(--font-header);
+  font-weight: 400;
+  font-size: var(--text-reveal);
+  line-height: 1.9;
+}
+@utility type-explanation {
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: var(--text-explanation);
+  line-height: 1.4;
+}
+@utility type-feedback {
+  /* Figma "incorrect/correct" — Inter 600 20 */
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: var(--text-question);
+  line-height: 1.2;
+}
+@utility type-label {
+  /* Figma "8 cards" / progress text — Inter 500/600 12 */
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: var(--text-caption);
+  line-height: 1.7;
+}
+@utility type-button {
+  font-family: var(--font-body);
+  font-weight: 400;
+  font-size: var(--text-button);
+  line-height: 1.2;
+}
+@utility type-pill {
+  font-family: var(--font-body);
+  font-weight: 500;
+  font-size: var(--text-pill);
+  line-height: 1.2;
+}
+@utility type-confirm {
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: var(--text-confirm);
+  line-height: 1.2;
+}
+@utility type-meta {
+  font-family: var(--font-body);
+  font-weight: 400;
+  font-size: var(--text-meta);
+  line-height: 1.3;
+}
+@utility type-caption {
+  font-family: var(--font-body);
+  font-weight: 500;
+  font-style: italic;
+  font-size: var(--text-caption);
+  line-height: 1.7;
+}
