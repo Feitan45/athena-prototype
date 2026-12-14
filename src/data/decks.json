@@ -258,6 +258,96 @@
           "explanation": "The collarbone, also called the clavicle, supports your shoulder, allowing wide arm movements.",
           "wrongExplanation": "The clavicle is the collarbone. It supports your shoulder, allowing wide arm movements.",
           "imageFocus": "center"
+        },
+        {
+          "id": "sodium-potassium-pump-drawing",
+          "type": "drawing",
+          "prompt": "Draw the Sodium Potassium pump interaction.",
+          "image": "images/sodiumPotassiumPump.png",
+          "imageAlt": "Cell membrane with a pump protein. Two K+ ions are outside the cell, above the membrane; three Na+ ions and ATP are inside the cell, below it.",
+          "explanation": "The pump uses ATP to move 3 Na+ out of the cell and 2 K+ into the cell.",
+          "drawing": {
+            "imageSize": [
+              399,
+              445
+            ],
+            "targets": [
+              {
+                "label": "Na+",
+                "direction": "out",
+                "points": [
+                  {
+                    "x": 252,
+                    "y": 302
+                  },
+                  {
+                    "x": 210,
+                    "y": 332
+                  },
+                  {
+                    "x": 261,
+                    "y": 351
+                  }
+                ]
+              },
+              {
+                "label": "K+",
+                "direction": "in",
+                "points": [
+                  {
+                    "x": 132,
+                    "y": 41
+                  },
+                  {
+                    "x": 165,
+                    "y": 54
+                  }
+                ]
+              }
+            ],
+            "zones": {
+              "outsideBelow": 165,
+              "insideAbove": 235
+            },
+            "answer": {
+              "circles": [
+                {
+                  "cx": 238,
+                  "cy": 326,
+                  "rx": 46,
+                  "ry": 46
+                },
+                {
+                  "cx": 148,
+                  "cy": 47,
+                  "rx": 36,
+                  "ry": 28
+                }
+              ],
+              "arrows": [
+                {
+                  "from": [
+                    222,
+                    278
+                  ],
+                  "to": [
+                    222,
+                    105
+                  ]
+                },
+                {
+                  "from": [
+                    150,
+                    78
+                  ],
+                  "to": [
+                    178,
+                    290
+                  ]
+                }
+              ]
+            }
+          }
         }
       ]
     }

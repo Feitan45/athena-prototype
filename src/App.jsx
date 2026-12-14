@@ -5,6 +5,7 @@ import Summary from './screens/Summary'
 import Reveal from './modes/Reveal'
 import Typing from './modes/Typing'
 import MultipleChoice from './modes/MultipleChoice'
+import Drawing from './modes/Drawing'
 
 /*
   App — deck → session → summary.
@@ -97,11 +98,11 @@ export default function App() {
     }
     const key = `${card.id}-${session.step}-${session.clozeMode}`
 
-    if (card.type === 'mcq') {
+    // MCQ and Drawing grade the answer, so they need to know if this is a second try.
+    const AnsweredMode = { mcq: MultipleChoice, drawing: Drawing }[card.type]
+    if (AnsweredMode) {
       const isReturning = session.results.some((r) => r.cardId === card.id)
-      return (
-        <MultipleChoice key={key} card={card} session={sessionInfo} onResult={recordResult} isReturning={isReturning} />
-      )
+      return <AnsweredMode key={key} card={card} session={sessionInfo} onResult={recordResult} isReturning={isReturning} />
     }
     const Mode = CLOZE_COMPONENTS[session.clozeMode]
     return (

@@ -40,7 +40,7 @@
 
 ## Study modes (behavior)
 - **Multiple choice:** pick 1 of 4 answers → instant right/wrong feedback
-- **Drawing:** sketch the answer on a canvas → tap to reveal and self-check
+- **Drawing:** sketch on the card image (pencil, stroke eraser, undo/redo) → **submit** → auto-graded with simple geometry (`src/utils/gradeDrawing.js`; rules per card in `decks.json`) → model answer drawn on top. If marked wrong, the user can tap "I was actually right"
 - **Reveal:** see the prompt with blanked-out words/phrases → tap a blank to reveal that word → keep revealing blanks one by one, or tap **Reveal all** → rate the question **Easy**, **Good**, or **Hard**
 - **Typing:** type the answer → check it, ignoring case and extra spaces
 - Every mode shows progress (e.g. 3/10) and a short summary screen at the end
@@ -91,7 +91,7 @@
 - [x] Multiple choice mode
 - [x] Reveal mode
 - [x] Typing mode
-- [ ] Drawing mode
+- [x] Drawing mode
 - [ ] End-of-session summary
 - [x] GitHub repo created
 - [x] Code pushed to the repo

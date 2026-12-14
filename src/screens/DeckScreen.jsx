@@ -23,7 +23,7 @@ const ERRORS = {
 const MODES = [
   { id: 'mcq', cardType: 'mcq', label: 'Simple Flashcards (MCQ)', description: 'Pick the right answer from 4 choices.' },
   { id: 'cloze', cardType: 'cloze', label: 'Reveal / Type', description: 'Fill in the blanks by revealing or typing.' },
-  { id: 'drawing', cardType: 'drawing', label: 'Drawing', description: 'Sketch the answer, then check it.', comingSoon: true },
+  { id: 'drawing', cardType: 'drawing', label: 'Drawing', description: 'Sketch the answer, then check it.' },
 ]
 const DEFAULT_MODES = MODES.filter((m) => !m.comingSoon).map((m) => m.id)
 
