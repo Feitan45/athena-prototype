@@ -96,4 +96,4 @@
 - [x] GitHub repo created
 - [x] Code pushed to the repo
 - [x] GitHub Pages turned on (repo Settings → Pages → Source: GitHub Actions)
-- [ ] Live link works and is added to my Framer portfolio
+- [x] Live link works and is added to my Framer portfolio
