@@ -95,5 +95,5 @@
 - [x] End-of-session summary (shown on finish and on back mid-session)
 - [x] GitHub repo created
 - [x] Code pushed to the repo
-- [ ] GitHub Pages turned on (repo Settings → Pages → Source: GitHub Actions)
+- [x] GitHub Pages turned on (repo Settings → Pages → Source: GitHub Actions)
 - [ ] Live link works and is added to my Framer portfolio
