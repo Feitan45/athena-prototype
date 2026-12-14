@@ -92,7 +92,7 @@
 - [x] Reveal mode
 - [x] Typing mode
 - [x] Drawing mode
-- [ ] End-of-session summary
+- [x] End-of-session summary (shown on finish and on back mid-session)
 - [x] GitHub repo created
 - [x] Code pushed to the repo
 - [ ] GitHub Pages turned on (repo Settings → Pages → Source: GitHub Actions)
